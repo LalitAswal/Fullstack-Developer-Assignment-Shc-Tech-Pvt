@@ -1,0 +1,39 @@
+# Git
+.git
+.gitignore
+
+# Python cache
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info
+dist/
+build/
+
+# Virtual environments
+.venv
+venv/
+env/
+
+# Secrets — NEVER bake these into the image
+.env
+
+# Test artefacts
+.pytest_cache
+htmlcov/
+.coverage
+*.xml
+
+# IDE / OS
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
+
+# Output (mounted as a volume at runtime)
+output/
+
+# Docs (not needed at runtime)
+*.md
